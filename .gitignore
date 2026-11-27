@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+airbnb_price.csv
+airbnb_last_review.tsv
+airbnb_room_type.xlsx
